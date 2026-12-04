@@ -1,0 +1,17 @@
+name: AbilitySMP
+version: 1.0.0
+main: me.abilitysmp.AbilitySMP
+api-version: '26.3'
+
+commands:
+  empower:
+    description: Ability SMP admin commands
+    usage: "/empower give [player] <item> | remove <player> | check <player> | reset <ability>"
+    permission: abilitysmp.admin
+  withdraw:
+    description: Turn your current ability back into a potion
+    usage: "/withdraw"
+
+permissions:
+  abilitysmp.admin:
+    default: op
