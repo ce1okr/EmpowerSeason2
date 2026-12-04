@@ -1,1 +1,1 @@
-rootProject.name = "AbilitySMP"
+rootProject.name = "EmpoweredSMPS2"
