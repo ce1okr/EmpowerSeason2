@@ -1,0 +1,4 @@
+# Limit normal Strength and Speed to level I (abilities can still give level II)
+cap-strength-speed: true
+# How long the "last player you hit" is remembered for Fire, Ocean and Regeneration
+target-memory-seconds: 30
